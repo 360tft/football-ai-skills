@@ -1,6 +1,6 @@
 # Football AI Skills
 
-Five free Claude skills for grassroots football coaches. Each skill is one `SKILL.md` file that tells Claude how to do one coaching job well.
+Eight free Claude skills for grassroots football coaches. Each skill is one `SKILL.md` file that tells Claude how to do one coaching job well.
 
 **[Join AI Football Skool (free)](https://www.skool.com/aifootball)** for the lesson that walks you through adding them, and to share the skills you write yourself.
 
@@ -13,6 +13,17 @@ Five free Claude skills for grassroots football coaches. Each skill is one `SKIL
 | [`player-feedback`](skills/player-feedback/SKILL.md) | Turns what you have seen into a short, fair note for a player, a parent or your records |
 | [`parent-message`](skills/parent-message/SKILL.md) | Drafts a clear message for the parents' group chat or one parent. You send it |
 | [`training-register`](skills/training-register/SKILL.md) | Keeps attendance in a CSV file and shows who has missed sessions |
+| [`equal-game-time`](skills/equal-game-time/SKILL.md) | Plans substitutions so every player gets a fair share of minutes |
+| [`match-day-plan`](skills/match-day-plan/SKILL.md) | Writes a one-page plan for the next match: shape, roles, team talk |
+| [`small-sided-game`](skills/small-sided-game/SKILL.md) | Designs a small-sided game with one rule linked to the skill you choose |
+
+## Your first win in 10 minutes
+
+1. Download the repo and zip the `plan-session` folder (steps below).
+2. Upload it to Claude under **Settings**, then **Capabilities**, then **Skills**.
+3. Ask: `Plan a 60 minute session for 12 U10s on passing, half a pitch, 12 balls and 30 cones`.
+
+You get an arrival game, a practice, a game and a kit list, with a change for 2 more or 2 fewer players. Check it, change what you do not like, and run it.
 
 ## Add them to Claude on the web or the desktop app
 
