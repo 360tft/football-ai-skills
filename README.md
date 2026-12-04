@@ -1,6 +1,6 @@
 # Football AI Skills
 
-Eight free Claude skills for grassroots football coaches. Each skill is one `SKILL.md` file that tells Claude how to do one coaching job well.
+Eight free Claude skills for grassroots football. Each skill is one `SKILL.md` file that tells Claude how to do one coaching job well.
 
 **[Join AI Football Skool (free)](https://www.skool.com/aifootball)** for the lesson that walks you through adding them, and to share the skills you write yourself.
 
@@ -49,7 +49,14 @@ Start `claude` and ask for a session plan.
 
 ## Want the full kit?
 
-[360tft/football-coach-os](https://github.com/360tft/football-coach-os) has these five skills set up in a ready folder with a team file, a `CLAUDE.md` that makes Claude your coaching assistant, and the steps to connect FootballGPT.
+[360tft/football-coach-os](https://github.com/360tft/football-coach-os) has these eight skills set up in a ready folder with a team file, a `CLAUDE.md` that makes Claude your coaching assistant, and the steps to connect FootballGPT.
+
+## Connect FootballGPT (MCP)
+
+Want animated practices, pitch visuals and a searchable practice library inside Claude? Connect the FootballGPT MCP server:
+
+- Setup and connector details: <https://footballgpt.co/mcp>
+- Full tool list and privacy notes: <https://footballgpt.co/help/mcp>
 
 ## Children's details
 
