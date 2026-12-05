@@ -25,6 +25,23 @@ Eight free Claude skills for grassroots football coaches. Each skill is one `SKI
 
 You get an arrival game, a practice, a game and a kit list, with a change for 2 more or 2 fewer players. Check it, change what you do not like, and run it.
 
+This is the shape of the answer (made-up team):
+
+```
+Session: Passing and receiving, U10, 12 players, 60 minutes
+Focus: Pass, then move to a new space.
+
+1. Arrival game (10): 4 grids of 10 x 10 metres, 3 players per grid, 1 ball. Pass to a
+   team mate, then move to a new space.
+2. Practice (20): 30 x 20 metres, 3 teams of 4. Two teams keep the ball, one defends.
+3. Game (20): 5v5 plus 2 on the sides. A goal only counts after 4 passes.
+4. Finish (10): 2 questions to ask the players.
+
+Kit list: 12 balls, 30 cones, 2 sets of bibs
+```
+
+More sample answers are in [`examples/`](examples/). Changes are in [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Add them to Claude on the web or the desktop app
 
 1. Download this repo: select **Code**, then **Download ZIP**, and unzip it.
@@ -49,7 +66,7 @@ Start `claude` and ask for a session plan.
 
 ## Want the full kit?
 
-[360tft/football-coach-os](https://github.com/360tft/football-coach-os) has these five skills set up in a ready folder with a team file, a `CLAUDE.md` that makes Claude your coaching assistant, and the steps to connect FootballGPT.
+[360tft/football-coach-os](https://github.com/360tft/football-coach-os) has these eight skills, plus two more that read your team file, set up in a ready folder with a team file, a `CLAUDE.md` that makes Claude your coaching assistant, and the steps to connect FootballGPT.
 
 ## Children's details
 
